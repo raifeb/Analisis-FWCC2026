@@ -1,0 +1,56 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env*
+!.env.example
+
+# Frontend / Node & Build Outputs
+node_modules/
+ui/node_modules/
+.svelte-kit/
+ui/.svelte-kit/
+ui/build/
+build/
+dist/
+ui/.next/
+ui/out/
+npm-debug.log*
+
+# Heavy Binaries, Raw PGNs & Regenerable Stockfish Cache
+Models/
+Dataset/
+analysis/data/raw/pgn/
+analysis/outputs/chess/stockfish_cache/
+*.exe
+
+# Photos Policy (ignore static/photos and static/images except placeholders)
+ui/static/photos/*
+!ui/static/photos/.gitkeep
+!ui/static/photos/*placeholder*
+ui/static/images/*
+!ui/static/images/.gitkeep
+!ui/static/images/*placeholder*
+
+# AI Agent Configs & Excluded Docs / Scripts / Tests
+.claude/
+.agents/
+.codex/
+.impeccable/
+CLAUDE.md
+AGENTS.md
+DESIGN.md
+docs/
+README.md
+/scripts/
+/tests/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
