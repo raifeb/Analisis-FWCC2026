@@ -23,6 +23,11 @@ def client():
 
 
 def test_health_metadata_and_no_local_path_leak(client: TestClient):
+    root = client.get("/")
+    assert root.status_code == 200
+    assert root.json()["status"] == "ok"
+    assert root.json()["health"] == "/api/health"
+
     health = client.get("/api/health")
     assert health.status_code == 200
     body = health.json()

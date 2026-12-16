@@ -72,4 +72,14 @@ async def rate_limit_and_log_middleware(request: Request, call_next):
     return response
 
 
+@app.get("/", tags=["system"])
+def root():
+    return {
+        "status": "ok",
+        "service": settings.app_name,
+        "version": settings.app_version,
+        "health": "/api/health",
+    }
+
+
 app.include_router(api_router)
