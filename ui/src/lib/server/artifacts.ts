@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import type { MediaAsset } from '$lib/components/PhotoSlot.svelte';
 import type {
 	AnalysisMetadata,
 	GameSummary,
@@ -163,4 +164,22 @@ export function loadPrerenderClockVerification(): RoundClockVerification[] {
 			anomaly_detail: anomalyDetail
 		};
 	});
+}
+
+export function filterAvailableAssets(
+	rawAssets: Record<string, MediaAsset>
+): Record<string, MediaAsset> {
+	const staticDir = existsSync(resolve(process.cwd(), 'static'))
+		? resolve(process.cwd(), 'static')
+		: resolve(process.cwd(), 'ui/static');
+	const out: Record<string, MediaAsset> = {};
+	for (const [key, item] of Object.entries(rawAssets)) {
+		if (item.src && item.src.startsWith('/')) {
+			const filePath = resolve(staticDir, item.src.slice(1));
+			out[key] = existsSync(filePath) ? item : { ...item, src: null };
+		} else {
+			out[key] = item;
+		}
+	}
+	return out;
 }

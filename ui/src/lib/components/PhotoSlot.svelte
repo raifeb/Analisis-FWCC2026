@@ -32,11 +32,14 @@
 	);
 
 	// Assets with permission_status === "menunggu" are rendered ONLY during local dev, never in production build.
+	let imgFailed = $state(false);
 	let activeSrc = $derived(
-		asset.src ||
-			(import.meta.env.DEV && asset.permission_status === 'menunggu' && asset.dev_src
-				? asset.dev_src
-				: null)
+		!imgFailed
+			? asset.src ||
+					(import.meta.env.DEV && asset.permission_status === 'menunggu' && asset.dev_src
+						? asset.dev_src
+						: null)
+			: null
 	);
 
 	let portraitInitials = $derived(
@@ -47,7 +50,12 @@
 <figure class="space-y-2">
 	<div class={`w-full ${ratioClass} rounded-xl bg-[#F3F3F1] border border-[#E5E5E2] overflow-hidden relative flex items-center justify-center`}>
 		{#if activeSrc}
-			<img src={activeSrc} alt={asset.caption} class="absolute inset-0 w-full h-full object-cover" />
+			<img
+				src={activeSrc}
+				alt={asset.caption}
+				onerror={() => (imgFailed = true)}
+				class="absolute inset-0 w-full h-full object-cover"
+			/>
 		{:else if asset.slot_type === 'portrait'}
 			<div class="flex flex-col items-center justify-center text-center px-3 py-3 space-y-2">
 				<span

@@ -69,6 +69,7 @@
 	let mobileMovesExpanded = $state(false);
 	let selectedQualityCategory = $state<string | null>(null);
 	let notationFilter = $state<NotationFilterMode>('all');
+	let failedAvatars = $state<Record<string, boolean>>({});
 
 	let movelistEl: HTMLDivElement | undefined = $state();
 
@@ -585,8 +586,10 @@
 	{@const isActiveTurn = plyIndex < moves.length && sideToMove === p.color}
 	{@const pAsset = playerAssets[p.name.includes('Sindarov') ? 'player-sindarov' : 'player-gukesh']}
 	{@const pAvatarSrc =
-		pAsset?.src ||
-		(import.meta.env.DEV && pAsset?.permission_status === 'menunggu' ? pAsset?.dev_src : null)}
+		pAsset && !failedAvatars[pAsset.id]
+			? pAsset.src ||
+				(import.meta.env.DEV && pAsset.permission_status === 'menunggu' ? pAsset.dev_src : null)
+			: null}
 	<div class="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-[#FAF9F7] border border-[#E6E5E1]">
 		<div class="flex items-center gap-3 min-w-0">
 			<!-- Circular 44px Portrait -->
@@ -595,7 +598,14 @@
 				aria-label={`Foto ${p.fullName}`}
 			>
 				{#if pAvatarSrc}
-					<img src={pAvatarSrc} alt={p.fullName} class="w-full h-full object-cover" />
+					<img
+						src={pAvatarSrc}
+						alt={p.fullName}
+						onerror={() => {
+							if (pAsset) failedAvatars[pAsset.id] = true;
+						}}
+						class="w-full h-full object-cover"
+					/>
 				{:else}
 					<span>{p.initials}</span>
 				{/if}
