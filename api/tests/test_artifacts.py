@@ -42,3 +42,13 @@ def test_key_findings_labels_text_and_links():
             assert item["ply"] is not None
             assert (int(item["game_id"]), int(item["ply"])) in moves
             assert item["review_link"] == f"/review/{int(item['game_id'])}?ply={int(item['ply'])}"
+
+
+def test_bundled_artifacts_match_disk():
+    from api.app.services.artifacts_bundle import has_bundled_artifact, load_bundled_artifact
+
+    disk_files = sorted(ARTIFACTS_DIR.glob("*.json"))
+    assert len(disk_files) == 7
+    for path in disk_files:
+        assert has_bundled_artifact(path.name), f"Missing {path.name} in artifacts_bundle"
+        assert load_bundled_artifact(path.name) == _load(path.name)

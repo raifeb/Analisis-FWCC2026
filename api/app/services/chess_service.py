@@ -9,6 +9,7 @@ from typing import Any, Dict, List, Optional
 from fastapi import HTTPException
 
 from api.app.core.config import get_settings
+from api.app.services.artifacts_bundle import has_bundled_artifact, load_bundled_artifact
 
 VALID_CATEGORIES = {
     "Best",
@@ -27,18 +28,21 @@ VALID_CATEGORIES = {
 class ChessArtifactStore:
     """Loads precomputed chess JSON artifacts from ``artifacts/chess/`` (read-only)."""
 
-    def __init__(self, artifacts_dir: Path):
+    def __init__(self, artifacts_dir: Path, allow_bundled_fallback: bool = False):
         self.artifacts_dir = artifacts_dir
+        self.allow_bundled_fallback = allow_bundled_fallback
 
     def _read_json(self, filename: str) -> Any:
         path = self.artifacts_dir / filename
-        if not path.exists():
-            raise HTTPException(
-                status_code=503,
-                detail=f"Required precomputed artifact not found: {path.name}",
-            )
-        with open(path, encoding="utf-8") as fh:
-            return json.load(fh)
+        if path.exists():
+            with open(path, encoding="utf-8") as fh:
+                return json.load(fh)
+        if self.allow_bundled_fallback and has_bundled_artifact(filename):
+            return load_bundled_artifact(filename)
+        raise HTTPException(
+            status_code=503,
+            detail=f"Required precomputed artifact not found: {path.name}",
+        )
 
     def get_health(self) -> Dict[str, Any]:
         games = self._read_json("games.json")
@@ -307,6 +311,6 @@ def get_store() -> ChessArtifactStore:
         ]
         for candidate in candidates:
             if (candidate / "games.json").exists():
-                return ChessArtifactStore(candidate)
+                return ChessArtifactStore(candidate, allow_bundled_fallback=True)
         artifacts_path = candidates[0]
-    return ChessArtifactStore(artifacts_path)
+    return ChessArtifactStore(artifacts_path, allow_bundled_fallback=True)

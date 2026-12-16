@@ -125,3 +125,10 @@ def test_error_paths_and_no_raw_pgn_export(client: TestClient):
 
     app.dependency_overrides[get_store] = lambda: ChessArtifactStore(Path("nonexistent_artifacts_dir"))
     assert client.get("/api/health").status_code == 503
+
+    app.dependency_overrides[get_store] = lambda: ChessArtifactStore(
+        Path("nonexistent_artifacts_dir"), allow_bundled_fallback=True
+    )
+    fallback_health = client.get("/api/health")
+    assert fallback_health.status_code == 200
+    assert fallback_health.json()["games_loaded"] == 13
