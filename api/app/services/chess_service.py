@@ -301,5 +301,12 @@ def get_store() -> ChessArtifactStore:
     settings = get_settings()
     artifacts_path = Path(settings.artifacts_dir)
     if not artifacts_path.is_absolute():
-        artifacts_path = settings.project_root / artifacts_path
+        candidates = [
+            settings.project_root / artifacts_path,
+            Path.cwd() / artifacts_path,
+        ]
+        for candidate in candidates:
+            if (candidate / "games.json").exists():
+                return ChessArtifactStore(candidate)
+        artifacts_path = candidates[0]
     return ChessArtifactStore(artifacts_path)
