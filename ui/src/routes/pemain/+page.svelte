@@ -152,25 +152,6 @@
 							</div>
 						</dl>
 					{/if}
-
-					<div class="pt-2 space-y-1 text-xs text-[#777777]">
-						<p class="font-medium text-[#181818]">Sumber</p>
-						<ul class="space-y-1">
-							{#each player.sources as src (src.url)}
-								<li>
-									<a
-										href={src.url}
-										target="_blank"
-										rel="noopener noreferrer"
-										class="text-[#B4232F] hover:underline"
-									>
-										{src.label}
-									</a>
-									<span> ({src.accessedDate})</span>
-								</li>
-							{/each}
-						</ul>
-					</div>
 				</div>
 			</article>
 		{/each}
