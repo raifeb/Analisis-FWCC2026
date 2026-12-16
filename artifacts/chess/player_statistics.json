@@ -1,0 +1,684 @@
+{
+  "Gukesh D": {
+    "games_played": 13,
+    "total_plies": 564,
+    "overall_acpl": 10.25,
+    "overall_accuracy_est": 93.89,
+    "mean_game_accuracy_est": 93.76,
+    "acpl_weighted_per_ply": 10.25,
+    "acpl_mean_per_game": 11.43,
+    "median_game_acpl": 6.02,
+    "acpl_std_dev": 10.87,
+    "best_count": 369,
+    "excellent_count": 74,
+    "good_count": 64,
+    "inaccuracy_count": 31,
+    "mistake_count": 18,
+    "blunder_count": 8,
+    "best_or_excellent_count": 443,
+    "best_or_excellent_pct": 78.55,
+    "primary_distribution": {
+      "Best": {
+        "count": 369,
+        "denominator": 564,
+        "pct": 65.43
+      },
+      "Excellent": {
+        "count": 74,
+        "denominator": 564,
+        "pct": 13.12
+      },
+      "Good": {
+        "count": 64,
+        "denominator": 564,
+        "pct": 11.35
+      },
+      "Inaccuracy": {
+        "count": 31,
+        "denominator": 564,
+        "pct": 5.5
+      },
+      "Mistake": {
+        "count": 18,
+        "denominator": 564,
+        "pct": 3.19
+      },
+      "Blunder": {
+        "count": 8,
+        "denominator": 564,
+        "pct": 1.42
+      }
+    },
+    "contextual_distribution": {
+      "Brilliant": {
+        "count": 1,
+        "denominator": 564,
+        "pct": 0.18,
+        "overlapping_with_primary": true
+      },
+      "Great Move": {
+        "count": 40,
+        "denominator": 564,
+        "pct": 7.09,
+        "overlapping_with_primary": true
+      },
+      "Book": {
+        "count": 75,
+        "denominator": 564,
+        "pct": 13.3,
+        "overlapping_with_primary": true
+      },
+      "Miss": {
+        "count": 2,
+        "denominator": 564,
+        "pct": 0.35,
+        "overlapping_with_primary": true
+      }
+    },
+    "phase_acpl_ply_mean": {
+      "endgame": 9.36,
+      "middlegame": 11.48,
+      "opening": 5.46
+    },
+    "phase_plies": {
+      "middlegame": 387,
+      "endgame": 96,
+      "opening": 81
+    },
+    "phase_acpl_mean": {
+      "opening": 5.53,
+      "middlegame": 13.09,
+      "endgame": 8.4
+    },
+    "per_game": [
+      {
+        "game_id": 1,
+        "color": "black",
+        "plies_played": 38,
+        "result": "1/2-1/2",
+        "eco_code": "C67",
+        "opening_name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+        "acpl": 2.66,
+        "accuracy_est": 99.21,
+        "inaccuracy_count": 1,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 2,
+          "Book": 7,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 2,
+        "color": "white",
+        "plies_played": 20,
+        "result": "1/2-1/2",
+        "eco_code": "D02",
+        "opening_name": "Queen's Pawn Game: London System",
+        "acpl": 4.2,
+        "accuracy_est": 98.14,
+        "inaccuracy_count": 0,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 0,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 3,
+        "color": "black",
+        "plies_played": 60,
+        "result": "1/2-1/2",
+        "eco_code": "C67",
+        "opening_name": "Ruy Lopez: Berlin Defense, Cordel Variation",
+        "acpl": 2.6,
+        "accuracy_est": 99.09,
+        "inaccuracy_count": 1,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 2,
+          "Book": 8,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 4,
+        "color": "white",
+        "plies_played": 34,
+        "result": "1/2-1/2",
+        "eco_code": "C43",
+        "opening_name": "Petrov's Defense: Modern Attack",
+        "acpl": 3.09,
+        "accuracy_est": 98.36,
+        "inaccuracy_count": 1,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 0,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 5,
+        "color": "black",
+        "plies_played": 46,
+        "result": "1-0",
+        "eco_code": "A05",
+        "opening_name": "King's Indian Attack",
+        "acpl": 19.02,
+        "accuracy_est": 92.44,
+        "inaccuracy_count": 4,
+        "mistake_count": 2,
+        "blunder_count": 2,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 5,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 6,
+        "color": "white",
+        "plies_played": 25,
+        "result": "0-1",
+        "eco_code": "B27",
+        "opening_name": "Sicilian Defense: Hyperaccelerated Dragon",
+        "acpl": 38.68,
+        "accuracy_est": 85.78,
+        "inaccuracy_count": 2,
+        "mistake_count": 1,
+        "blunder_count": 3,
+        "contextual_counts": {
+          "Brilliant": 1,
+          "Great Move": 2,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 7,
+        "color": "black",
+        "plies_played": 48,
+        "result": "1/2-1/2",
+        "eco_code": "C01",
+        "opening_name": "French Defense: Exchange Variation",
+        "acpl": 4.83,
+        "accuracy_est": 98.26,
+        "inaccuracy_count": 1,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 4,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 8,
+        "color": "white",
+        "plies_played": 41,
+        "result": "1/2-1/2",
+        "eco_code": "A30",
+        "opening_name": "English Opening: Symmetrical Variation",
+        "acpl": 6.02,
+        "accuracy_est": 97.45,
+        "inaccuracy_count": 3,
+        "mistake_count": 1,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 4,
+          "Book": 5,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 9,
+        "color": "black",
+        "plies_played": 40,
+        "result": "1/2-1/2",
+        "eco_code": "B06",
+        "opening_name": "Modern Defense",
+        "acpl": 21.93,
+        "accuracy_est": 79.8,
+        "inaccuracy_count": 6,
+        "mistake_count": 5,
+        "blunder_count": 1,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 3,
+          "Book": 5,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 10,
+        "color": "white",
+        "plies_played": 43,
+        "result": "1/2-1/2",
+        "eco_code": "C42",
+        "opening_name": "Petrov's Defense: Nimzowitsch Attack",
+        "acpl": 8.05,
+        "accuracy_est": 90.82,
+        "inaccuracy_count": 2,
+        "mistake_count": 2,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 6,
+          "Book": 5,
+          "Miss": 1
+        }
+      },
+      {
+        "game_id": 11,
+        "color": "black",
+        "plies_played": 68,
+        "result": "0-1",
+        "eco_code": "A05",
+        "opening_name": "King's Indian Attack",
+        "acpl": 10.82,
+        "accuracy_est": 93.96,
+        "inaccuracy_count": 4,
+        "mistake_count": 3,
+        "blunder_count": 1,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 11,
+          "Book": 4,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 12,
+        "color": "white",
+        "plies_played": 33,
+        "result": "0-1",
+        "eco_code": "C42",
+        "opening_name": "Petrov's Defense: Nimzowitsch Attack",
+        "acpl": 21.64,
+        "accuracy_est": 91.4,
+        "inaccuracy_count": 4,
+        "mistake_count": 2,
+        "blunder_count": 1,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 0,
+          "Book": 5,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 13,
+        "color": "black",
+        "plies_played": 68,
+        "result": "1/2-1/2",
+        "eco_code": "B22",
+        "opening_name": "Sicilian Defense: Alapin Variation",
+        "acpl": 5.03,
+        "accuracy_est": 94.2,
+        "inaccuracy_count": 2,
+        "mistake_count": 2,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 1,
+          "Book": 6,
+          "Miss": 1
+        }
+      }
+    ]
+  },
+  "Javokhir Sindarov": {
+    "games_played": 13,
+    "total_plies": 564,
+    "overall_acpl": 8.44,
+    "overall_accuracy_est": 94.66,
+    "mean_game_accuracy_est": 95.08,
+    "acpl_weighted_per_ply": 8.44,
+    "acpl_mean_per_game": 7.67,
+    "median_game_acpl": 5.54,
+    "acpl_std_dev": 6.65,
+    "best_count": 371,
+    "excellent_count": 88,
+    "good_count": 48,
+    "inaccuracy_count": 32,
+    "mistake_count": 23,
+    "blunder_count": 2,
+    "best_or_excellent_count": 459,
+    "best_or_excellent_pct": 81.38,
+    "primary_distribution": {
+      "Best": {
+        "count": 371,
+        "denominator": 564,
+        "pct": 65.78
+      },
+      "Excellent": {
+        "count": 88,
+        "denominator": 564,
+        "pct": 15.6
+      },
+      "Good": {
+        "count": 48,
+        "denominator": 564,
+        "pct": 8.51
+      },
+      "Inaccuracy": {
+        "count": 32,
+        "denominator": 564,
+        "pct": 5.67
+      },
+      "Mistake": {
+        "count": 23,
+        "denominator": 564,
+        "pct": 4.08
+      },
+      "Blunder": {
+        "count": 2,
+        "denominator": 564,
+        "pct": 0.35
+      }
+    },
+    "contextual_distribution": {
+      "Brilliant": {
+        "count": 1,
+        "denominator": 564,
+        "pct": 0.18,
+        "overlapping_with_primary": true
+      },
+      "Great Move": {
+        "count": 53,
+        "denominator": 564,
+        "pct": 9.4,
+        "overlapping_with_primary": true
+      },
+      "Book": {
+        "count": 77,
+        "denominator": 564,
+        "pct": 13.65,
+        "overlapping_with_primary": true
+      },
+      "Miss": {
+        "count": 4,
+        "denominator": 564,
+        "pct": 0.71,
+        "overlapping_with_primary": true
+      }
+    },
+    "phase_acpl_ply_mean": {
+      "endgame": 13.15,
+      "middlegame": 8.05,
+      "opening": 4.9
+    },
+    "phase_plies": {
+      "middlegame": 390,
+      "endgame": 93,
+      "opening": 81
+    },
+    "phase_acpl_mean": {
+      "opening": 5.07,
+      "middlegame": 7.84,
+      "endgame": 8.83
+    },
+    "per_game": [
+      {
+        "game_id": 1,
+        "color": "white",
+        "plies_played": 38,
+        "result": "1/2-1/2",
+        "eco_code": "C67",
+        "opening_name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+        "acpl": 3.18,
+        "accuracy_est": 98.96,
+        "inaccuracy_count": 1,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 3,
+          "Book": 7,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 2,
+        "color": "black",
+        "plies_played": 20,
+        "result": "1/2-1/2",
+        "eco_code": "D02",
+        "opening_name": "Queen's Pawn Game: London System",
+        "acpl": 3.95,
+        "accuracy_est": 98.66,
+        "inaccuracy_count": 0,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 0,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 3,
+        "color": "white",
+        "plies_played": 60,
+        "result": "1/2-1/2",
+        "eco_code": "C67",
+        "opening_name": "Ruy Lopez: Berlin Defense, Cordel Variation",
+        "acpl": 2.37,
+        "accuracy_est": 99.13,
+        "inaccuracy_count": 1,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 4,
+          "Book": 8,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 4,
+        "color": "black",
+        "plies_played": 33,
+        "result": "1/2-1/2",
+        "eco_code": "C43",
+        "opening_name": "Petrov's Defense: Modern Attack",
+        "acpl": 2.85,
+        "accuracy_est": 98.54,
+        "inaccuracy_count": 1,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 1,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 5,
+        "color": "white",
+        "plies_played": 47,
+        "result": "1-0",
+        "eco_code": "A05",
+        "opening_name": "King's Indian Attack",
+        "acpl": 7.32,
+        "accuracy_est": 97.11,
+        "inaccuracy_count": 5,
+        "mistake_count": 1,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 7,
+          "Book": 5,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 6,
+        "color": "black",
+        "plies_played": 25,
+        "result": "0-1",
+        "eco_code": "B27",
+        "opening_name": "Sicilian Defense: Hyperaccelerated Dragon",
+        "acpl": 4.88,
+        "accuracy_est": 93.76,
+        "inaccuracy_count": 1,
+        "mistake_count": 1,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 3,
+          "Book": 5,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 7,
+        "color": "white",
+        "plies_played": 48,
+        "result": "1/2-1/2",
+        "eco_code": "C01",
+        "opening_name": "French Defense: Exchange Variation",
+        "acpl": 5.54,
+        "accuracy_est": 98.06,
+        "inaccuracy_count": 4,
+        "mistake_count": 0,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 1,
+          "Great Move": 2,
+          "Book": 5,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 8,
+        "color": "black",
+        "plies_played": 40,
+        "result": "1/2-1/2",
+        "eco_code": "A30",
+        "opening_name": "English Opening: Symmetrical Variation",
+        "acpl": 6.22,
+        "accuracy_est": 97.53,
+        "inaccuracy_count": 1,
+        "mistake_count": 1,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 0,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 9,
+        "color": "white",
+        "plies_played": 41,
+        "result": "1/2-1/2",
+        "eco_code": "B06",
+        "opening_name": "Modern Defense",
+        "acpl": 22.05,
+        "accuracy_est": 80.06,
+        "inaccuracy_count": 5,
+        "mistake_count": 5,
+        "blunder_count": 1,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 4,
+          "Book": 6,
+          "Miss": 4
+        }
+      },
+      {
+        "game_id": 10,
+        "color": "black",
+        "plies_played": 42,
+        "result": "1/2-1/2",
+        "eco_code": "C42",
+        "opening_name": "Petrov's Defense: Nimzowitsch Attack",
+        "acpl": 7.76,
+        "accuracy_est": 92.41,
+        "inaccuracy_count": 4,
+        "mistake_count": 1,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 7,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 11,
+        "color": "white",
+        "plies_played": 68,
+        "result": "0-1",
+        "eco_code": "A05",
+        "opening_name": "King's Indian Attack",
+        "acpl": 22.34,
+        "accuracy_est": 90.62,
+        "inaccuracy_count": 7,
+        "mistake_count": 10,
+        "blunder_count": 1,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 5,
+          "Book": 5,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 12,
+        "color": "black",
+        "plies_played": 33,
+        "result": "0-1",
+        "eco_code": "C42",
+        "opening_name": "Petrov's Defense: Nimzowitsch Attack",
+        "acpl": 4.94,
+        "accuracy_est": 97.46,
+        "inaccuracy_count": 0,
+        "mistake_count": 1,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 2,
+          "Book": 6,
+          "Miss": 0
+        }
+      },
+      {
+        "game_id": 13,
+        "color": "white",
+        "plies_played": 69,
+        "result": "1/2-1/2",
+        "eco_code": "B22",
+        "opening_name": "Sicilian Defense: Alapin Variation",
+        "acpl": 6.25,
+        "accuracy_est": 93.8,
+        "inaccuracy_count": 2,
+        "mistake_count": 3,
+        "blunder_count": 0,
+        "contextual_counts": {
+          "Brilliant": 0,
+          "Great Move": 15,
+          "Book": 6,
+          "Miss": 0
+        }
+      }
+    ]
+  }
+}

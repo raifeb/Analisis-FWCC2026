@@ -1,0 +1,27 @@
+game_id,player,color,plies_played,acpl,accuracy_est,best_count,excellent_count,good_count,inaccuracy_count,mistake_count,blunder_count,best_or_excellent_pct,contextual_counts,opening_acpl,middlegame_acpl,endgame_acpl,critical_moments_count,avg_emt_sec,time_trouble_plies
+1,Javokhir Sindarov,white,38,3.18,98.96,29,4,4,1,0,0,86.84,"{'Brilliant': 0, 'Great Move': 3, 'Book': 7, 'Miss': 0}",1.71,3.52,,0,189.5,0
+1,Gukesh D,black,38,2.66,99.21,29,5,3,1,0,0,89.47,"{'Brilliant': 0, 'Great Move': 2, 'Book': 7, 'Miss': 0}",1.14,3.0,,0,163.8,1
+2,Gukesh D,white,20,4.2,98.14,13,3,4,0,0,0,80.0,"{'Brilliant': 0, 'Great Move': 0, 'Book': 6, 'Miss': 0}",2.5,4.93,,0,265.1,0
+2,Javokhir Sindarov,black,20,3.95,98.66,10,7,3,0,0,0,85.0,"{'Brilliant': 0, 'Great Move': 0, 'Book': 6, 'Miss': 0}",1.83,4.86,,0,89.1,0
+3,Javokhir Sindarov,white,60,2.37,99.13,49,5,5,1,0,0,90.0,"{'Brilliant': 0, 'Great Move': 4, 'Book': 8, 'Miss': 0}",0.0,4.28,0.78,0,144.7,7
+3,Gukesh D,black,60,2.6,99.09,47,6,6,1,0,0,88.33,"{'Brilliant': 0, 'Great Move': 2, 'Book': 8, 'Miss': 0}",4.75,3.75,0.54,0,149.7,0
+4,Gukesh D,white,34,3.09,98.36,25,6,2,1,0,0,91.18,"{'Brilliant': 0, 'Great Move': 0, 'Book': 6, 'Miss': 0}",6.33,2.39,,0,200.6,0
+4,Javokhir Sindarov,black,33,2.85,98.54,26,3,3,1,0,0,87.88,"{'Brilliant': 0, 'Great Move': 1, 'Book': 6, 'Miss': 0}",6.5,2.04,,0,184.9,0
+5,Javokhir Sindarov,white,47,7.32,97.11,29,11,1,5,1,0,85.11,"{'Brilliant': 0, 'Great Move': 7, 'Book': 5, 'Miss': 0}",8.83,7.27,6.8,1,157.8,0
+5,Gukesh D,black,46,19.02,92.44,31,4,3,4,2,2,76.09,"{'Brilliant': 0, 'Great Move': 5, 'Book': 6, 'Miss': 0}",4.0,17.52,27.53,3,173.4,6
+6,Gukesh D,white,25,38.68,85.78,11,3,5,2,1,3,56.0,"{'Brilliant': 1, 'Great Move': 2, 'Book': 6, 'Miss': 0}",3.17,49.89,,5,314.6,0
+6,Javokhir Sindarov,black,25,4.88,93.76,19,3,1,1,1,0,88.0,"{'Brilliant': 0, 'Great Move': 3, 'Book': 5, 'Miss': 0}",6.83,4.26,,1,195.9,0
+7,Javokhir Sindarov,white,48,5.54,98.06,31,8,5,4,0,0,81.25,"{'Brilliant': 1, 'Great Move': 2, 'Book': 5, 'Miss': 0}",7.17,6.14,0.33,0,164.2,5
+7,Gukesh D,black,48,4.83,98.26,25,14,8,1,0,0,81.25,"{'Brilliant': 0, 'Great Move': 4, 'Book': 6, 'Miss': 0}",7.5,4.63,3.57,0,180.0,2
+8,Gukesh D,white,41,6.02,97.45,27,5,5,3,1,0,78.05,"{'Brilliant': 0, 'Great Move': 4, 'Book': 5, 'Miss': 0}",7.83,7.83,3.47,0,142.9,0
+8,Javokhir Sindarov,black,40,6.22,97.53,21,10,7,1,1,0,77.5,"{'Brilliant': 0, 'Great Move': 0, 'Book': 6, 'Miss': 0}",7.5,6.65,5.35,0,83.2,0
+9,Javokhir Sindarov,white,41,22.05,80.06,23,5,2,5,5,1,68.29,"{'Brilliant': 0, 'Great Move': 4, 'Book': 6, 'Miss': 4}",2.67,30.38,1.17,4,187.1,9
+9,Gukesh D,black,40,21.93,79.8,17,7,4,6,5,1,60.0,"{'Brilliant': 0, 'Great Move': 3, 'Book': 5, 'Miss': 0}",8.17,29.32,1.17,4,183.7,7
+10,Gukesh D,white,43,8.05,90.82,29,3,7,2,2,0,74.42,"{'Brilliant': 0, 'Great Move': 6, 'Book': 5, 'Miss': 1}",4.83,8.57,,2,193.8,6
+10,Javokhir Sindarov,black,42,7.76,92.41,28,4,5,4,1,0,76.19,"{'Brilliant': 0, 'Great Move': 7, 'Book': 6, 'Miss': 0}",3.67,8.44,,1,174.1,3
+11,Javokhir Sindarov,white,68,22.34,90.62,34,9,7,7,10,1,63.24,"{'Brilliant': 0, 'Great Move': 5, 'Book': 5, 'Miss': 0}",9.5,12.75,38.58,9,143.4,11
+11,Gukesh D,black,68,10.82,93.96,47,4,9,4,3,1,75.0,"{'Brilliant': 0, 'Great Move': 11, 'Book': 4, 'Miss': 0}",13.33,7.83,14.15,3,144.5,23
+12,Gukesh D,white,33,21.64,91.4,17,7,2,4,2,1,72.73,"{'Brilliant': 0, 'Great Move': 0, 'Book': 5, 'Miss': 0}",4.83,25.37,,2,204.0,0
+12,Javokhir Sindarov,black,33,4.94,97.46,23,7,2,0,1,0,90.91,"{'Brilliant': 0, 'Great Move': 2, 'Book': 6, 'Miss': 0}",5.17,4.89,,3,161.2,0
+13,Javokhir Sindarov,white,69,6.25,93.8,49,12,3,2,3,0,88.41,"{'Brilliant': 0, 'Great Move': 15, 'Book': 6, 'Miss': 0}",4.5,6.41,,2,140.3,5
+13,Gukesh D,black,68,5.03,94.2,51,7,6,2,2,0,85.29,"{'Brilliant': 0, 'Great Move': 1, 'Book': 6, 'Miss': 1}",3.5,5.18,,2,146.3,3

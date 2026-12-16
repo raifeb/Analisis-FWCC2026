@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.0-multipv3",
+  "engine_name": "Stockfish 19",
+  "engine_binary_name": "stockfish-windows-x86-64-universal.exe",
+  "nodes_per_position": 750000,
+  "depth_limit": null,
+  "threads": 4,
+  "hash_mb": 256,
+  "multipv": 3,
+  "uci_show_wdl": true,
+  "cp_cap": 1000,
+  "primary_classification_thresholds_cp_loss": {
+    "best": 0,
+    "excellent_max": 10,
+    "good_max": 25,
+    "inaccuracy_max": 50,
+    "mistake_max": 150
+  },
+  "contextual_label_rules": {
+    "book": {
+      "max_cp_loss": 25
+    },
+    "great_move": {
+      "max_cp_loss": 10,
+      "min_top2_gap_cp": 100,
+      "min_wdl_gap_top2": 0.12,
+      "exclude_trivial_recapture": true
+    },
+    "brilliant": {
+      "max_cp_loss": 10,
+      "min_top2_gap_cp": 100,
+      "min_eval_after_mover_cp": -50,
+      "min_sacrificed_piece_value": 3
+    },
+    "miss": {
+      "min_eval_before_mover_cp": 150,
+      "min_win_prob_before_mover": 0.65,
+      "min_cp_loss": 100,
+      "max_eval_after_mover_cp": 75,
+      "min_win_prob_loss": 0.15
+    }
+  },
+  "contextual_label_counts": {
+    "Brilliant": 2,
+    "Great Move": 93,
+    "Book": 152,
+    "Miss": 6
+  },
+  "critical_moment_rules": {
+    "min_cp_swing": 80,
+    "min_wdl_win_prob_swing": 0.12,
+    "min_top2_gap_cp": 75
+  },
+  "perspective_convention": {
+    "eval_white": "Positif menguntungkan Putih, negatif menguntungkan Hitam (grafik evaluasi & bilah papan).",
+    "eval_mover": "Positif menguntungkan pemain yang melangkah (untuk menghitung cp_loss >= 0)."
+  },
+  "dataset_version": "FWC-2026-13Games-1128Plies",
+  "unique_positions_evaluated": 1141,
+  "compute_duration_sec": 0.0,
+  "analysis_timestamp_utc": "2026-12-15T07:22:15.527560+00:00"
+}

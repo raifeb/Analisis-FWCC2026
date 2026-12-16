@@ -1,0 +1,14 @@
+game_id,filename,size_bytes,sha256_prefix,parse_errors,total_plies,total_moves,clk_tags_found,clk_coverage_pct,emt_tags_found,emt_coverage_pct,clock_anomalies,has_reference_time,termination_observed
+1,game_01.pgn,2734,fe592e33e16a,0,76,38,26,34.2,75,98.7,1,False,threefold_repetition
+2,game_02.pgn,2029,0adec1203d05,0,40,20,38,95.0,39,97.5,0,False,threefold_repetition
+3,game_03.pgn,5417,b37ba07ccd2d,0,120,60,117,97.5,118,98.3,0,True,agreement_or_other
+4,game_04.pgn,3222,12c711c5f33d,0,67,34,66,98.5,67,100.0,0,False,threefold_repetition
+5,game_05.pgn,4344,68d25f0d8672,0,93,47,93,100.0,92,98.9,0,True,resignation_or_forfeit
+6,game_06.pgn,2519,e73da3e801f4,0,50,25,49,98.0,49,98.0,0,True,resignation_or_forfeit
+7,game_07.pgn,4502,ef10f7dbdf9f,0,96,48,96,100.0,96,100.0,0,True,agreement_or_other
+8,game_08.pgn,3855,749e7c9dc3ba,0,81,41,80,98.8,81,100.0,0,True,agreement_or_other
+9,game_09.pgn,3814,3956b2437dbf,0,81,41,81,100.0,78,96.3,0,True,agreement_or_other
+10,game_10.pgn,4024,627c2eabcc12,0,85,43,84,98.8,85,100.0,0,True,agreement_or_other
+11,game_11.pgn,6105,7295d0016148,0,136,68,136,100.0,135,99.3,0,False,resignation_or_forfeit
+12,game_12.pgn,3226,8b3fddcfb236,0,66,33,66,100.0,66,100.0,0,True,resignation_or_forfeit
+13,game_13.pgn,6195,a13af5fd7935,0,137,69,137,100.0,135,98.5,0,True,agreement_or_other

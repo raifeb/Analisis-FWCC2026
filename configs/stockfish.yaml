@@ -1,0 +1,45 @@
+engine:
+  name: "Stockfish 19"
+  binary_path: "Models/stockfish/stockfish-windows-x86-64-universal.exe"
+  threads: 4
+  hash_mb: 256
+  nodes: 750000
+  multipv: 3
+  uci_show_wdl: true
+
+evaluation:
+  # Cap mate/extreme evaluations consistently when computing CP loss
+  mate_cp_equivalent: 1000
+  cp_cap: 1000
+  # Layer A: 6 mutually exclusive primary classification thresholds (mover POV cp_loss)
+  thresholds_cp_loss:
+    best: 0
+    excellent_max: 10
+    good_max: 25
+    inaccuracy_max: 50
+    mistake_max: 150
+    # > 150 cp_loss => Blunder
+  # Layer B: 4 overlapping contextual label criteria (never based solely on cp_loss)
+  contextual_labels:
+    book:
+      max_cp_loss: 25
+    great_move:
+      max_cp_loss: 10
+      min_top2_gap_cp: 100
+      min_wdl_gap_top2: 0.12
+      exclude_trivial_recapture: true
+    brilliant:
+      max_cp_loss: 10
+      min_top2_gap_cp: 100
+      min_eval_after_mover_cp: -50
+      min_sacrificed_piece_value: 3
+    miss:
+      min_eval_before_mover_cp: 150
+      min_win_prob_before_mover: 0.65
+      min_cp_loss: 100
+      max_eval_after_mover_cp: 75
+      min_win_prob_loss: 0.15
+  critical_moment:
+    min_cp_swing: 80
+    min_wdl_win_prob_swing: 0.12
+    min_top2_gap_cp: 75
