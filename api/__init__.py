@@ -1,0 +1,1 @@
+"""CHESSPULSE FastAPI backend package."""
