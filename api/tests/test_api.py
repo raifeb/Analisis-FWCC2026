@@ -137,3 +137,21 @@ def test_error_paths_and_no_raw_pgn_export(client: TestClient):
     fallback_health = client.get("/api/health")
     assert fallback_health.status_code == 200
     assert fallback_health.json()["games_loaded"] == 13
+
+
+def test_cors_allows_production_vercel_origins(client: TestClient):
+    for origin in ("https://fwcc-ui-2026.vercel.app", "https://fwcc-2026.vercel.app"):
+        preflight = client.options(
+            "/api/games/6",
+            headers={
+                "Origin": origin,
+                "Access-Control-Request-Method": "GET",
+                "Access-Control-Request-Headers": "Accept",
+            },
+        )
+        assert preflight.status_code == 200
+        assert preflight.headers.get("access-control-allow-origin") == origin
+
+        res = client.get("/api/games/6", headers={"Origin": origin})
+        assert res.status_code == 200
+        assert res.headers.get("access-control-allow-origin") == origin

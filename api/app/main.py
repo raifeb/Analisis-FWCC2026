@@ -28,7 +28,22 @@ app = FastAPI(
     description="Read-Only Chess Game Analysis API (FIDE World Championship 2026: Sindarov vs Gukesh D)",
 )
 
-origins = [o.strip() for o in settings.cors_origins.split(",") if o.strip()]
+_DEFAULT_CORS_ORIGINS = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:4173",
+    "http://127.0.0.1:4173",
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    "https://fwcc-ui-2026.vercel.app",
+    "https://fwcc-2026.vercel.app",
+]
+_env_origins = [
+    o.strip().strip("\"'").rstrip("/")
+    for o in settings.cors_origins.split(",")
+    if o.strip()
+]
+origins = list(dict.fromkeys([*_DEFAULT_CORS_ORIGINS, *_env_origins]))
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
