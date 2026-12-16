@@ -1,0 +1,173 @@
+{
+  "hero": {
+    "kicker": "FIDE World Chess Championship 2026 · Cologny",
+    "headline": "Sindarov juara dunia setelah menang 7,5–5,5 atas Gukesh.",
+    "summary": "Empat babak pertama berakhir remis. Sindarov unggul lewat Babak 5, 6, dan 12 sebelum remis di Babak 13."
+  },
+  "age_narrative": {
+    "title": "Dua Pecatur Muda di Panggung Kejuaraan Dunia",
+    "cards": [
+      {
+        "id": "match-termuda",
+        "player_id": "both",
+        "headline": "Laga gelar tunggal (undisputed) termuda",
+        "text": "Keduanya memulai babak pembuka pada usia 20 tahun, menjadikannya laga juara dunia tunggal (undisputed) termuda.",
+        "source_label": "Al Jazeera",
+        "source_url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
+      },
+      {
+        "id": "usia-awal-match",
+        "player_id": "both",
+        "headline": "Sama-sama 20 tahun di awal laga",
+        "text": "Saat babak pertama dimulai di Cologny, baik Gukesh maupun Sindarov sama-sama berusia 20 tahun.",
+        "source_label": "World Chess",
+        "source_url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+      },
+      {
+        "id": "gukesh-juara-termuda",
+        "player_id": "gukesh",
+        "headline": "Juara dunia tunggal (undisputed) termuda 2024",
+        "text": "Gukesh meraih gelar juara dunia tunggal (undisputed) termuda sepanjang catatan pada 2024 di usia 18 tahun.",
+        "source_label": "Wikipedia — Gukesh Dommaraju",
+        "source_url": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju"
+      },
+      {
+        "id": "sindarov-kedua-termuda",
+        "player_id": "sindarov",
+        "headline": "Juara tunggal (undisputed) termuda kedua",
+        "text": "Sindarov genap 21 tahun saat Babak 12 dan menjadi juara dunia tunggal (undisputed) termuda kedua.",
+        "source_label": "World Chess & Wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov",
+        "secondary_source_label": "World Chess",
+        "secondary_source_url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+      }
+    ]
+  },
+  "decisive_stories": [
+    {
+      "game_id": 5,
+      "ply": 62,
+      "score_after_round": "Sindarov 3 – 2 Gukesh",
+      "winner_label": "Sindarov menang (Putih)",
+      "title": "Babak 5: blunder 31...Qd2 membuka keunggulan pertama",
+      "sentences": [
+        "Sindarov meraih kemenangan pertama lewat buah Putih.",
+        "Menurut Stockfish 19, 31...Qd2 milik Gukesh kehilangan 2,64 bidak (saran: bxa4)."
+      ],
+      "diagram": {
+        "fen": "3rk3/5p1p/p3p1pP/1p2P1P1/P1p5/2P1QPK1/1P1q4/R7 w - - 1 32",
+        "orientation": "white",
+        "highlight_from": "d5",
+        "highlight_to": "d2",
+        "move_label": "31...Qd2 (Hitam, Gukesh D)",
+        "caption": "Posisi setelah 31...Qd2; saran Stockfish 19 adalah bxa4."
+      },
+      "photo_slot_id": "story-game-5",
+      "review_link": "/review/5?ply=62",
+      "news_links": [
+        {
+          "label": "World Chess",
+          "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+        },
+        {
+          "label": "Chess.com",
+          "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13"
+        }
+      ]
+    },
+    {
+      "game_id": 6,
+      "ply": 45,
+      "score_after_round": "Sindarov 4 – 2 Gukesh",
+      "winner_label": "Sindarov menang (Hitam)",
+      "title": "Babak 6: pengorbanan 13...Rxf3 dan blunder 23. Qg4",
+      "sentences": [
+        "Sindarov memainkan 13...Rxf3, pilihan terbaik Stockfish 19.",
+        "Gukesh membalas 23. Qg4 yang kehilangan 3,55 bidak (saran: h4).",
+        "Sindarov menang dengan buah Hitam."
+      ],
+      "diagram": {
+        "fen": "2r3k1/pp2p1bp/1nq3p1/3b4/2npNBQ1/P2B4/1PP2PPP/2K1R2R b - - 12 23",
+        "orientation": "white",
+        "highlight_from": "e2",
+        "highlight_to": "g4",
+        "move_label": "23. Qg4 (Putih, Gukesh D)",
+        "caption": "Posisi setelah 23. Qg4; saran Stockfish 19 adalah h4."
+      },
+      "photo_slot_id": "story-game-6",
+      "review_link": "/review/6?ply=45",
+      "news_links": [
+        {
+          "label": "World Chess",
+          "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+        },
+        {
+          "label": "Chess.com",
+          "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13"
+        }
+      ]
+    },
+    {
+      "game_id": 11,
+      "ply": 133,
+      "score_after_round": "Sindarov 6 – 5 Gukesh",
+      "winner_label": "Gukesh menang (Hitam)",
+      "title": "Babak 11: Gukesh memangkas jarak jadi 6–5",
+      "sentences": [
+        "Gukesh meraih satu-satunya kemenangan dengan buah Hitam.",
+        "Menurut Stockfish 19, 67. Kg1 milik Sindarov kehilangan 2,24 bidak (saran: Ke1)."
+      ],
+      "diagram": {
+        "fen": "8/8/R7/6p1/6P1/p4k2/r7/6K1 b - - 3 67",
+        "orientation": "white",
+        "highlight_from": "f1",
+        "highlight_to": "g1",
+        "move_label": "67. Kg1 (Putih, Sindarov)",
+        "caption": "Posisi setelah 67. Kg1; saran Stockfish 19 adalah Ke1."
+      },
+      "photo_slot_id": "story-game-11",
+      "review_link": "/review/11?ply=133",
+      "news_links": [
+        {
+          "label": "World Chess",
+          "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+        },
+        {
+          "label": "Chess.com",
+          "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13"
+        }
+      ]
+    },
+    {
+      "game_id": 12,
+      "ply": 66,
+      "score_after_round": "Sindarov 7 – 5 Gukesh",
+      "winner_label": "Sindarov menang (Hitam)",
+      "title": "Babak 12: pengorbanan menteri 33...Qe2+",
+      "sentences": [
+        "Pada ulang tahun ke-21, Sindarov kembali menjauh.",
+        "Setelah 32. Qg2 (kehilangan 3,47 bidak), 33...Qe2+ diikuti Gukesh menyerah."
+      ],
+      "diagram": {
+        "fen": "1k2r3/1p1brpR1/p2p4/2p4p/2P2b1P/1PPB1P2/P1K1qBQ1/7R w - - 2 34",
+        "orientation": "white",
+        "highlight_from": "e6",
+        "highlight_to": "e2",
+        "move_label": "33...Qe2+ (Hitam, Sindarov)",
+        "caption": "Posisi akhir setelah 33...Qe2+, pilihan #1 Stockfish 19."
+      },
+      "photo_slot_id": "story-game-12",
+      "review_link": "/review/12?ply=66",
+      "news_links": [
+        {
+          "label": "World Chess",
+          "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+        },
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates"
+        }
+      ]
+    }
+  ]
+}
