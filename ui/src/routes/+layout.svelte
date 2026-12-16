@@ -3,21 +3,7 @@
 	import { page } from '$app/stores';
 	import { Menu, X } from 'lucide-svelte';
 
-	let {
-		data,
-		children
-	}: {
-		data?: { matchSummary?: { totalGames: number; finalScoreText: string; siteLabel: string } };
-		children: any;
-	} = $props();
-
-	let matchSummary = $derived(
-		data?.matchSummary ?? {
-			totalGames: 0,
-			finalScoreText: 'Sindarov vs Gukesh D',
-			siteLabel: 'Jenewa'
-		}
-	);
+	let { children }: { children: any } = $props();
 
 	let mobileOpen = $state(false);
 	let triggerBtn: HTMLButtonElement | undefined = $state();
