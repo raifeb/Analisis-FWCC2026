@@ -12,7 +12,8 @@ class Settings(BaseSettings):
     cors_origins: str = (
         "http://localhost:5173,http://127.0.0.1:5173,"
         "http://localhost:4173,http://127.0.0.1:4173,"
-        "http://localhost:3000,http://127.0.0.1:3000"
+        "http://localhost:3000,http://127.0.0.1:3000,"
+        "https://fwcc-ui-2026.vercel.app,https://fwcc-2026.vercel.app"
     )
     rate_limit_per_minute: int = 240
     project_root: Path = Path(__file__).resolve().parents[3]
