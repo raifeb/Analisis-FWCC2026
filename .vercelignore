@@ -1,0 +1,13 @@
+Models/
+Dataset/
+analysis/
+docs/
+ui/
+tests/
+scripts/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
