@@ -29,13 +29,16 @@ analysis/data/raw/pgn/
 analysis/outputs/chess/stockfish_cache/
 *.exe
 
-# Photos Policy (ignore static/photos and static/images except placeholders)
+# Photos Policy (ignore unapproved photos except placeholders and credited match/player assets)
 ui/static/photos/*
 !ui/static/photos/.gitkeep
 !ui/static/photos/*placeholder*
 ui/static/images/*
 !ui/static/images/.gitkeep
 !ui/static/images/*placeholder*
+!ui/static/images/match-hero-fide.jpg
+!ui/static/images/player-gukesh.webp
+!ui/static/images/player-sindarov.webp
 
 # AI Agent Configs & Excluded Docs / Scripts / Tests
 .claude/
