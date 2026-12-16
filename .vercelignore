@@ -2,8 +2,9 @@ Models/
 Dataset/
 analysis/
 docs/
-ui/
-tests/
+ui/node_modules/
+ui/.svelte-kit/
+/tests/
 scripts/
 .venv/
 .env
